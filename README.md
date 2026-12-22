@@ -145,6 +145,10 @@ Used in production to build and ship WordPress plugins. Issues and pull
 requests are welcome, but this is a tool maintained for its own use first —
 there is no support commitment and no release cadence.
 
+## Written up
+
+What the scaffold is for and how to generate a plugin with it: [Scaffolding a WordPress Plugin in an Afternoon](https://maidens.co.za/blog/building-plugins-with-ai/wordpress-plugin-bootstrap-ai/?mtm_campaign=github-readme&mtm_kwd=wp-plugin-scaffold).
+
 ## Licence
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
